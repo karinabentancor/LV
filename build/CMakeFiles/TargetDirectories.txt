@@ -1,0 +1,10 @@
+C:/Users/Luna/Downloads/LV/LV/build/CMakeFiles/LiveCue.dir
+C:/Users/Luna/Downloads/LV/LV/build/CMakeFiles/LiveCue_rc_lib.dir
+C:/Users/Luna/Downloads/LV/LV/build/CMakeFiles/INSTALL.dir
+C:/Users/Luna/Downloads/LV/LV/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Luna/Downloads/LV/LV/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/Luna/Downloads/LV/LV/build/_deps/juce-build/CMakeFiles/INSTALL.dir
+C:/Users/Luna/Downloads/LV/LV/build/_deps/juce-build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Luna/Downloads/LV/LV/build/_deps/juce-build/modules/CMakeFiles/INSTALL.dir
+C:/Users/Luna/Downloads/LV/LV/build/_deps/juce-build/extras/Build/CMakeFiles/INSTALL.dir
+C:/Users/Luna/Downloads/LV/LV/build/_deps/juce-build/extras/Build/juceaide/CMakeFiles/INSTALL.dir

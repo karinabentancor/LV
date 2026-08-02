@@ -1,0 +1,20 @@
+^C:\USERS\LUNA\DOWNLOADS\LV\LV\BUILD\CMAKEFILES\D935727B141BC2421D31FA65AFF8FB86\LIVECUE_RESOURCES.RC.RULE
+setlocal
+_deps\juce-build\tools\extras\Build\juceaide\juceaide_artefacts\Debug\juceaide.exe rcfile C:/Users/Luna/Downloads/LV/LV/build/LiveCue_artefacts/JuceLibraryCode/Info.txt C:/Users/Luna/Downloads/LV/LV/build/LiveCue_artefacts/JuceLibraryCode/LiveCue_resources.rc
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\LUNA\DOWNLOADS\LV\LV\CMAKELISTS.TXT
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/Luna/Downloads/LV/LV -BC:/Users/Luna/Downloads/LV/LV/build --check-stamp-file C:/Users/Luna/Downloads/LV/LV/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

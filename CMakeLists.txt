@@ -40,3 +40,5 @@ target_link_libraries(LiveCue PRIVATE
     juce::juce_recommended_lto_flags
     juce::juce_recommended_warning_flags
 )
+
+juce_generate_juce_header(LiveCue)

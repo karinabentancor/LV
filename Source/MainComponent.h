@@ -1,18 +1,37 @@
 #pragma once
 #include <JuceHeader.h>
 
-// Un "pad" dispara un archivo de audio precargado.
 class TrackPad : public juce::TextButton
 {
 public:
-    explicit TrackPad(const juce::File& audioFile)
-        : juce::TextButton(audioFile.getFileNameWithoutExtension()),
-          file(audioFile)
+    TrackPad(int index, int colourIndex)
+        : slotIndex(index), colourIndex(colourIndex)
     {
         setClickingTogglesState(false);
     }
 
+    int slotIndex;
+    int colourIndex;
+    bool assigned = false;
+    bool armed = false;
     juce::File file;
+};
+
+class FuturisticLookAndFeel : public juce::LookAndFeel_V4
+{
+public:
+    juce::Font getTextButtonFont(juce::TextButton& button, int buttonHeight) override
+    {
+        if (dynamic_cast<TrackPad*>(&button) != nullptr)
+            return juce::Font("Consolas", (float) buttonHeight * 0.32f, juce::Font::bold);
+
+        return LookAndFeel_V4::getTextButtonFont(button, buttonHeight);
+    }
+
+    juce::Font getLabelFont(juce::Label& label) override
+    {
+        return juce::Font("Consolas", label.getFont().getHeight(), juce::Font::bold);
+    }
 };
 
 class MainComponent : public juce::Component,
@@ -26,7 +45,6 @@ public:
     void paint(juce::Graphics&) override;
     void resized() override;
 
-    // FileBrowserListener: doble click en un archivo lo agrega como pad
     void selectionChanged() override {}
     void fileClicked(const juce::File&, const juce::MouseEvent&) override {}
     void fileDoubleClicked(const juce::File& file) override;
@@ -34,46 +52,45 @@ public:
 
 private:
     void timerCallback() override;
-    void addPadForFile(const juce::File& file);
-    void playFile(const juce::File& file, TrackPad* padPressed);
+    void assignFileToPad(TrackPad& pad, const juce::File& file);
+    void playPad(TrackPad& pad);
     void rebuildPadLayout();
     void filterFiles(const juce::String& search);
+    void setDensity(int newDensity);
 
-    // --- Audio ---
+    FuturisticLookAndFeel lookAndFeel;
+
     juce::AudioFormatManager formatManager;
     juce::AudioDeviceManager deviceManager;
     juce::AudioTransportSource transportSource;
     std::unique_ptr<juce::AudioFormatReaderSource> readerSource;
     juce::AudioSourcePlayer audioSourcePlayer;
 
-    // --- Buscador de carpetas (sidebar) ---
     juce::TextEditor searchBox;
     juce::TimeSliceThread fileScanThread { "fileScan" };
     std::unique_ptr<juce::DirectoryContentsList> directoryList;
+    std::unique_ptr<juce::WildcardFileFilter> fileFilter;
     std::unique_ptr<juce::FileTreeComponent> fileTree;
     juce::File rootFolder;
 
-    // --- Grid de pads (tracks precargados) ---
     juce::Viewport padViewport;
     juce::Component padContainer;
+    static constexpr int numPads = 6;
     juce::OwnedArray<TrackPad> pads;
     TrackPad* currentlyPlayingPad = nullptr;
+    TrackPad* armedPad = nullptr;
 
-    // --- Panel de edicion minima ---
     juce::Label selectedTrackLabel;
     juce::Slider volumeSlider;
     juce::Slider fadeInSlider;
     juce::Slider fadeOutSlider;
     juce::ToggleButton loopToggle { "Loop" };
-    juce::TextButton stopButton { "Detener" };
+    juce::TextButton stopButton { "Stop" };
 
-    // --- Selector de densidad de visualizacion ---
-    juce::TextButton compactBtn  { "Compacta" };
-    juce::TextButton mediumBtn   { "Media" };
-    juce::TextButton largeBtn    { "Grande / en vivo" };
-    enum class Density { compact, medium, large };
-    Density density = Density::medium;
-    void setDensity(Density d);
+    juce::TextButton compactBtn;
+    juce::TextButton mediumBtn;
+    juce::TextButton largeBtn;
+    int density = 2;
 
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR(MainComponent)
 };

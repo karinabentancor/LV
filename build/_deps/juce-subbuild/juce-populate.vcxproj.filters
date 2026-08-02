@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Luna\Downloads\LV\LV\build\_deps\juce-subbuild\CMakeFiles\8d676e8a47edd4febcee6b6fa7ebfd04\juce-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Luna\Downloads\LV\LV\build\_deps\juce-subbuild\CMakeFiles\8d676e8a47edd4febcee6b6fa7ebfd04\juce-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Luna\Downloads\LV\LV\build\_deps\juce-subbuild\CMakeFiles\8d676e8a47edd4febcee6b6fa7ebfd04\juce-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Luna\Downloads\LV\LV\build\_deps\juce-subbuild\CMakeFiles\8d676e8a47edd4febcee6b6fa7ebfd04\juce-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Luna\Downloads\LV\LV\build\_deps\juce-subbuild\CMakeFiles\8d676e8a47edd4febcee6b6fa7ebfd04\juce-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Luna\Downloads\LV\LV\build\_deps\juce-subbuild\CMakeFiles\8d676e8a47edd4febcee6b6fa7ebfd04\juce-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Luna\Downloads\LV\LV\build\_deps\juce-subbuild\CMakeFiles\8d676e8a47edd4febcee6b6fa7ebfd04\juce-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Luna\Downloads\LV\LV\build\_deps\juce-subbuild\CMakeFiles\8d676e8a47edd4febcee6b6fa7ebfd04\juce-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Luna\Downloads\LV\LV\build\_deps\juce-subbuild\CMakeFiles\29c7b002939c2d18ea5225ad3016b853\juce-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Luna\Downloads\LV\LV\build\_deps\juce-subbuild\CMakeFiles\2c17187317bbbc9fb8639c4db87e412d\juce-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Luna\Downloads\LV\LV\build\_deps\juce-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Luna\Downloads\LV\LV\build\_deps\juce-subbuild\CMakeFiles\juce-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{4DB084CB-D17A-3D6C-BF01-0F146AE7E468}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

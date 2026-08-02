@@ -1,0 +1,10 @@
+^C:\USERS\LUNA\DOWNLOADS\LV\LV\BUILD\_DEPS\JUCE-BUILD\TOOLS\CMAKEFILES\DA30C9F7A10BDC3F672C0685A111E669\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/Luna/Downloads/LV/LV/build/_deps/juce-src -BC:/Users/Luna/Downloads/LV/LV/build/_deps/juce-build/tools --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Luna/Downloads/LV/LV/build/_deps/juce-build/tools/JUCE.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

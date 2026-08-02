@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Luna\Downloads\LV\LV\build\CMakeFiles\d935727b141bc2421d31fa65aff8fb86\LiveCue_resources.rc.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Luna\Downloads\LV\LV\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="C:\Users\Luna\Downloads\LV\LV\build\LiveCue_artefacts\JuceLibraryCode\LiveCue_resources.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{2CC84CE6-616B-3844-B01C-CF3C7C218912}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{58A02DDB-5759-31E4-9019-79B5AE8BBBF7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

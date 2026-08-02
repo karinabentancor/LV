@@ -1,0 +1,2924 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 2,
+					"id" : "1DxLVfKU3TY6Muvy_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-1DxLVfKU3TY6Muvy_dict-Debug-8cf19a9412fd7ea62239.json",
+					"name" : "1DxLVfKU3TY6Muvy_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "2BwjC0FR1LO865xR_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-2BwjC0FR1LO865xR_dict-Debug-c2ce7e73d7e9bbfcf8ea.json",
+					"name" : "2BwjC0FR1LO865xR_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "8kRQLIgAri35UqdA_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-8kRQLIgAri35UqdA_dict-Debug-44c6b32a29510a460ef2.json",
+					"name" : "8kRQLIgAri35UqdA_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "G4wc7QRkErO4Hs2P_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-G4wc7QRkErO4Hs2P_dict-Debug-1f5f4670820312cc09c7.json",
+					"name" : "G4wc7QRkErO4Hs2P_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Git::Git::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Git__Git-Debug-b208927bcd7534eee8ed.json",
+					"name" : "Git::Git",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "HxnubXEtt1McWNO9_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-HxnubXEtt1McWNO9_dict-Debug-56d0fb998c73db10236a.json",
+					"name" : "HxnubXEtt1McWNO9_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "MpUbS6kSCZAy8VPu_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-MpUbS6kSCZAy8VPu_dict-Debug-62ca6f453a3a799cdaa4.json",
+					"name" : "MpUbS6kSCZAy8VPu_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "QZjr7SHOGJTxWS7H_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-QZjr7SHOGJTxWS7H_dict-Debug-9b24712d9e961cd1c7c5.json",
+					"name" : "QZjr7SHOGJTxWS7H_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "R4FLrHT6KBDSDdcl_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-R4FLrHT6KBDSDdcl_dict-Debug-72d54af2d011fd9d2ee2.json",
+					"name" : "R4FLrHT6KBDSDdcl_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "W5OHoIBzfNKPe0uy_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-W5OHoIBzfNKPe0uy_dict-Debug-612587a3ac3576bfdc1d.json",
+					"name" : "W5OHoIBzfNKPe0uy_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "ZK0ZpCbHYwAz0I62_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-ZK0ZpCbHYwAz0I62_dict-Debug-88d9e528b3a893af5641.json",
+					"name" : "ZK0ZpCbHYwAz0I62_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "bvoDgdTYMaPE4EpS_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-bvoDgdTYMaPE4EpS_dict-Debug-1a0e20cb3a841ce35c98.json",
+					"name" : "bvoDgdTYMaPE4EpS_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "cxorsoH7NOAIxlyM_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-cxorsoH7NOAIxlyM_dict-Debug-0705ec1edf52da467c50.json",
+					"name" : "cxorsoH7NOAIxlyM_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "e2cuQHDb6fIGuJCL_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-e2cuQHDb6fIGuJCL_dict-Debug-665ed7457e3b4e9570de.json",
+					"name" : "e2cuQHDb6fIGuJCL_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "fPeC1AjjNh3uOqYo_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-fPeC1AjjNh3uOqYo_dict-Debug-d6af49c3d63bbf9fe0b5.json",
+					"name" : "fPeC1AjjNh3uOqYo_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "j4R0QfSJKADjeP6I_dict::@b17b3e1e09fe040c08a3",
+					"jsonFile" : "target-j4R0QfSJKADjeP6I_dict-Debug-4bc7fba471fd2dacd771.json",
+					"name" : "j4R0QfSJKADjeP6I_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "jMMBcOfvrLRbU5cb_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-jMMBcOfvrLRbU5cb_dict-Debug-d8e2c223572c64f8f3e0.json",
+					"name" : "jMMBcOfvrLRbU5cb_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_analytics::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_analytics-Debug-a9faae11dfc49663fd40.json",
+					"name" : "juce_analytics",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_ara_headers::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_ara_headers-Debug-8cdb1cc9b3103c14c510.json",
+					"name" : "juce_ara_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "juce_atomic_wrapper::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-juce_atomic_wrapper-Debug-702c6e181f86163b0eec.json",
+					"name" : "juce_atomic_wrapper",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_basics::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_basics-Debug-a982abac0052ead50f88.json",
+					"name" : "juce_audio_basics",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_devices::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_devices-Debug-392bff2b8a3047c1ef6e.json",
+					"name" : "juce_audio_devices",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_formats::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_formats-Debug-34a18a57df8068d1c33f.json",
+					"name" : "juce_audio_formats",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client-Debug-4c99570fc84758c69cbc.json",
+					"name" : "juce_audio_plugin_client",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_AAX::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_AAX-Debug-be8a8ccf08e7789eeb10.json",
+					"name" : "juce_audio_plugin_client_AAX",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_LV2::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_LV2-Debug-43512345dd1399710305.json",
+					"name" : "juce_audio_plugin_client_LV2",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_Standalone::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_Standalone-Debug-b3862170bfb69467a108.json",
+					"name" : "juce_audio_plugin_client_Standalone",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_Unity::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_Unity-Debug-e1bda54ce78e1497ba30.json",
+					"name" : "juce_audio_plugin_client_Unity",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_VST::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_VST-Debug-7f80a7bdde4adea080ec.json",
+					"name" : "juce_audio_plugin_client_VST",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_VST3::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_VST3-Debug-b98dda8bfdbdb546aaa3.json",
+					"name" : "juce_audio_plugin_client_VST3",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_processors::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_processors-Debug-4a58f192634beddbbfc2.json",
+					"name" : "juce_audio_processors",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_utils::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_utils-Debug-66d47edd4142e9ab980d.json",
+					"name" : "juce_audio_utils",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_box2d::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_box2d-Debug-21457c796370ceb75ace.json",
+					"name" : "juce_box2d",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "juce_build_tools::@b17b3e1e09fe040c08a3",
+					"jsonFile" : "target-juce_build_tools-Debug-91dbf2c923868170b7da.json",
+					"name" : "juce_build_tools",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_core::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_core-Debug-95103f454f800ed56c72.json",
+					"name" : "juce_core",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_cryptography::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_cryptography-Debug-fb9e43f6fd632581a94b.json",
+					"name" : "juce_cryptography",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_data_structures::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_data_structures-Debug-951764367d09d66ad9d2.json",
+					"name" : "juce_data_structures",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_dsp::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_dsp-Debug-66b724e527b2fb099409.json",
+					"name" : "juce_dsp",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_events::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_events-Debug-e9f548eb7792983a54bc.json",
+					"name" : "juce_events",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_graphics::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_graphics-Debug-5cf190cf04a9f7544289.json",
+					"name" : "juce_graphics",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_gui_basics::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_gui_basics-Debug-626c047855bde5ffb610.json",
+					"name" : "juce_gui_basics",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_gui_extra::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_gui_extra-Debug-438ddf1bcafa0bff6886.json",
+					"name" : "juce_gui_extra",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_lilv_headers::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_lilv_headers-Debug-49ee7d793f9e1366d93d.json",
+					"name" : "juce_lilv_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_midi_ci::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_midi_ci-Debug-5bd2a79e15ad3eb4a51b.json",
+					"name" : "juce_midi_ci",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_opengl::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_opengl-Debug-0ac3ec0556748d94aa44.json",
+					"name" : "juce_opengl",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_osc::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_osc-Debug-83b8cd1a360aedfae051.json",
+					"name" : "juce_osc",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_product_unlocking::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_product_unlocking-Debug-2137a5b1a1716e9369ce.json",
+					"name" : "juce_product_unlocking",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "juce_recommended_config_flags::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-juce_recommended_config_flags-Debug-5ebbe66bbfb7d6377332.json",
+					"name" : "juce_recommended_config_flags",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "juce_recommended_lto_flags::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-juce_recommended_lto_flags-Debug-32af7feac999ef2bab13.json",
+					"name" : "juce_recommended_lto_flags",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "juce_recommended_warning_flags::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-juce_recommended_warning_flags-Debug-3126d67d612fa418fa9c.json",
+					"name" : "juce_recommended_warning_flags",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "juce_tools::juceaide::@39bbaba721cceed7ecae",
+					"jsonFile" : "target-juce_tools__juceaide-Debug-6eb24e5fef1ebc603e2a.json",
+					"name" : "juce_tools::juceaide",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_video::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_video-Debug-86633a88d7f8086ef0da.json",
+					"name" : "juce_video",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_vst3_headers::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_vst3_headers-Debug-22bc66e2137572c87c2c.json",
+					"name" : "juce_vst3_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "juceaide::@39bbaba721cceed7ecae",
+					"jsonFile" : "target-juceaide-Debug-ddac9164fab79fbb08cb.json",
+					"name" : "juceaide",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "ld2WaLW8vi5T1Jc4_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-ld2WaLW8vi5T1Jc4_dict-Debug-822f15e9d72d2b8cb728.json",
+					"name" : "ld2WaLW8vi5T1Jc4_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "ol7S9KyQac6ha9jx_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-ol7S9KyQac6ha9jx_dict-Debug-d11b36692262f2df2999.json",
+					"name" : "ol7S9KyQac6ha9jx_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "uYAjxVRIxvVorvFH_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-uYAjxVRIxvVorvFH_dict-Debug-9bedd8c66a3af16abbee.json",
+					"name" : "uYAjxVRIxvVorvFH_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "veFgyRp2x3REe3GL_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-veFgyRp2x3REe3GL_dict-Debug-e57c31b2224a2396f4ba.json",
+					"name" : "veFgyRp2x3REe3GL_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "wRwyqMWjICOR77MH_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-wRwyqMWjICOR77MH_dict-Debug-3ccd5c814d00825628fd.json",
+					"name" : "wRwyqMWjICOR77MH_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "zUMRWAkSUhSOpeVz_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-zUMRWAkSUhSOpeVz_dict-Debug-2dc21bc53a64886dfa42.json",
+					"name" : "zUMRWAkSUhSOpeVz_dict",
+					"projectIndex" : 1
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						4
+					],
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-f040eec181a89de70dbe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						4
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						19,
+						47,
+						48,
+						49
+					],
+					"build" : "_deps/juce-build",
+					"childIndexes" : 
+					[
+						2,
+						3
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.juce-build-Debug-feb666f2552ae83a0756.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "build/_deps/juce-src",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						16,
+						17,
+						18,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41,
+						42,
+						43,
+						44,
+						45,
+						46,
+						51,
+						52,
+						54,
+						55,
+						56,
+						57,
+						58,
+						59
+					],
+					"build" : "_deps/juce-build/modules",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.juce-build.modules-Debug-7f225451825e276bd5b4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "build/_deps/juce-src/modules"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						15,
+						33
+					],
+					"build" : "_deps/juce-build/extras/Build",
+					"childIndexes" : 
+					[
+						4
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.juce-build.extras.Build-Debug-8def0d7f97e7fb585df1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "build/_deps/juce-src/extras/Build"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						50,
+						53
+					],
+					"build" : "_deps/juce-build/extras/Build/juceaide",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.juce-build.extras.Build.juceaide-Debug-18c705668d59ce0084ac.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "build/_deps/juce-src/extras/Build/juceaide"
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						4
+					],
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "LiveCue",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						4
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41,
+						42,
+						43,
+						44,
+						45,
+						46,
+						47,
+						48,
+						49,
+						50,
+						51,
+						52,
+						53,
+						54,
+						55,
+						56,
+						57,
+						58,
+						59
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					"name" : "JUCE",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-Debug-ccec9ad9af7214dae3c5.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ALL_BUILD::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-ALL_BUILD-Debug-b7d12e9f0792e5b011c3.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "LiveCue::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LiveCue-Debug-de1387866b59a9682fb2.json",
+					"name" : "LiveCue",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "LiveCue_rc_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LiveCue_rc_lib-Debug-a208aa0e8163b2e6caf8.json",
+					"name" : "LiveCue_rc_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-Debug-71df62d8ab4f2d142104.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 2,
+					"id" : "1DxLVfKU3TY6Muvy_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-1DxLVfKU3TY6Muvy_dict-Release-8cf19a9412fd7ea62239.json",
+					"name" : "1DxLVfKU3TY6Muvy_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "2BwjC0FR1LO865xR_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-2BwjC0FR1LO865xR_dict-Release-c2ce7e73d7e9bbfcf8ea.json",
+					"name" : "2BwjC0FR1LO865xR_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "8kRQLIgAri35UqdA_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-8kRQLIgAri35UqdA_dict-Release-44c6b32a29510a460ef2.json",
+					"name" : "8kRQLIgAri35UqdA_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "G4wc7QRkErO4Hs2P_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-G4wc7QRkErO4Hs2P_dict-Release-1f5f4670820312cc09c7.json",
+					"name" : "G4wc7QRkErO4Hs2P_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Git::Git::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Git__Git-Release-b208927bcd7534eee8ed.json",
+					"name" : "Git::Git",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "HxnubXEtt1McWNO9_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-HxnubXEtt1McWNO9_dict-Release-56d0fb998c73db10236a.json",
+					"name" : "HxnubXEtt1McWNO9_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "MpUbS6kSCZAy8VPu_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-MpUbS6kSCZAy8VPu_dict-Release-62ca6f453a3a799cdaa4.json",
+					"name" : "MpUbS6kSCZAy8VPu_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "QZjr7SHOGJTxWS7H_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-QZjr7SHOGJTxWS7H_dict-Release-9b24712d9e961cd1c7c5.json",
+					"name" : "QZjr7SHOGJTxWS7H_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "R4FLrHT6KBDSDdcl_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-R4FLrHT6KBDSDdcl_dict-Release-72d54af2d011fd9d2ee2.json",
+					"name" : "R4FLrHT6KBDSDdcl_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "W5OHoIBzfNKPe0uy_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-W5OHoIBzfNKPe0uy_dict-Release-612587a3ac3576bfdc1d.json",
+					"name" : "W5OHoIBzfNKPe0uy_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "ZK0ZpCbHYwAz0I62_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-ZK0ZpCbHYwAz0I62_dict-Release-88d9e528b3a893af5641.json",
+					"name" : "ZK0ZpCbHYwAz0I62_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "bvoDgdTYMaPE4EpS_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-bvoDgdTYMaPE4EpS_dict-Release-1a0e20cb3a841ce35c98.json",
+					"name" : "bvoDgdTYMaPE4EpS_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "cxorsoH7NOAIxlyM_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-cxorsoH7NOAIxlyM_dict-Release-0705ec1edf52da467c50.json",
+					"name" : "cxorsoH7NOAIxlyM_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "e2cuQHDb6fIGuJCL_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-e2cuQHDb6fIGuJCL_dict-Release-665ed7457e3b4e9570de.json",
+					"name" : "e2cuQHDb6fIGuJCL_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "fPeC1AjjNh3uOqYo_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-fPeC1AjjNh3uOqYo_dict-Release-d6af49c3d63bbf9fe0b5.json",
+					"name" : "fPeC1AjjNh3uOqYo_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "j4R0QfSJKADjeP6I_dict::@b17b3e1e09fe040c08a3",
+					"jsonFile" : "target-j4R0QfSJKADjeP6I_dict-Release-4bc7fba471fd2dacd771.json",
+					"name" : "j4R0QfSJKADjeP6I_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "jMMBcOfvrLRbU5cb_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-jMMBcOfvrLRbU5cb_dict-Release-d8e2c223572c64f8f3e0.json",
+					"name" : "jMMBcOfvrLRbU5cb_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_analytics::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_analytics-Release-a9faae11dfc49663fd40.json",
+					"name" : "juce_analytics",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_ara_headers::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_ara_headers-Release-8cdb1cc9b3103c14c510.json",
+					"name" : "juce_ara_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "juce_atomic_wrapper::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-juce_atomic_wrapper-Release-702c6e181f86163b0eec.json",
+					"name" : "juce_atomic_wrapper",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_basics::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_basics-Release-a982abac0052ead50f88.json",
+					"name" : "juce_audio_basics",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_devices::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_devices-Release-392bff2b8a3047c1ef6e.json",
+					"name" : "juce_audio_devices",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_formats::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_formats-Release-34a18a57df8068d1c33f.json",
+					"name" : "juce_audio_formats",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client-Release-4c99570fc84758c69cbc.json",
+					"name" : "juce_audio_plugin_client",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_AAX::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_AAX-Release-be8a8ccf08e7789eeb10.json",
+					"name" : "juce_audio_plugin_client_AAX",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_LV2::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_LV2-Release-43512345dd1399710305.json",
+					"name" : "juce_audio_plugin_client_LV2",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_Standalone::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_Standalone-Release-b3862170bfb69467a108.json",
+					"name" : "juce_audio_plugin_client_Standalone",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_Unity::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_Unity-Release-e1bda54ce78e1497ba30.json",
+					"name" : "juce_audio_plugin_client_Unity",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_VST::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_VST-Release-7f80a7bdde4adea080ec.json",
+					"name" : "juce_audio_plugin_client_VST",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_VST3::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_VST3-Release-b98dda8bfdbdb546aaa3.json",
+					"name" : "juce_audio_plugin_client_VST3",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_processors::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_processors-Release-4a58f192634beddbbfc2.json",
+					"name" : "juce_audio_processors",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_utils::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_utils-Release-66d47edd4142e9ab980d.json",
+					"name" : "juce_audio_utils",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_box2d::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_box2d-Release-21457c796370ceb75ace.json",
+					"name" : "juce_box2d",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "juce_build_tools::@b17b3e1e09fe040c08a3",
+					"jsonFile" : "target-juce_build_tools-Release-91dbf2c923868170b7da.json",
+					"name" : "juce_build_tools",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_core::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_core-Release-95103f454f800ed56c72.json",
+					"name" : "juce_core",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_cryptography::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_cryptography-Release-fb9e43f6fd632581a94b.json",
+					"name" : "juce_cryptography",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_data_structures::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_data_structures-Release-951764367d09d66ad9d2.json",
+					"name" : "juce_data_structures",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_dsp::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_dsp-Release-66b724e527b2fb099409.json",
+					"name" : "juce_dsp",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_events::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_events-Release-e9f548eb7792983a54bc.json",
+					"name" : "juce_events",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_graphics::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_graphics-Release-5cf190cf04a9f7544289.json",
+					"name" : "juce_graphics",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_gui_basics::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_gui_basics-Release-626c047855bde5ffb610.json",
+					"name" : "juce_gui_basics",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_gui_extra::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_gui_extra-Release-438ddf1bcafa0bff6886.json",
+					"name" : "juce_gui_extra",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_lilv_headers::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_lilv_headers-Release-49ee7d793f9e1366d93d.json",
+					"name" : "juce_lilv_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_midi_ci::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_midi_ci-Release-5bd2a79e15ad3eb4a51b.json",
+					"name" : "juce_midi_ci",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_opengl::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_opengl-Release-0ac3ec0556748d94aa44.json",
+					"name" : "juce_opengl",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_osc::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_osc-Release-83b8cd1a360aedfae051.json",
+					"name" : "juce_osc",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_product_unlocking::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_product_unlocking-Release-2137a5b1a1716e9369ce.json",
+					"name" : "juce_product_unlocking",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "juce_recommended_config_flags::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-juce_recommended_config_flags-Release-5ebbe66bbfb7d6377332.json",
+					"name" : "juce_recommended_config_flags",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "juce_recommended_lto_flags::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-juce_recommended_lto_flags-Release-c7e65c10cca97af0ef2d.json",
+					"name" : "juce_recommended_lto_flags",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "juce_recommended_warning_flags::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-juce_recommended_warning_flags-Release-3126d67d612fa418fa9c.json",
+					"name" : "juce_recommended_warning_flags",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "juce_tools::juceaide::@39bbaba721cceed7ecae",
+					"jsonFile" : "target-juce_tools__juceaide-Release-6feae86d7d01db4e12d2.json",
+					"name" : "juce_tools::juceaide",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_video::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_video-Release-86633a88d7f8086ef0da.json",
+					"name" : "juce_video",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_vst3_headers::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_vst3_headers-Release-22bc66e2137572c87c2c.json",
+					"name" : "juce_vst3_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "juceaide::@39bbaba721cceed7ecae",
+					"jsonFile" : "target-juceaide-Release-ddac9164fab79fbb08cb.json",
+					"name" : "juceaide",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "ld2WaLW8vi5T1Jc4_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-ld2WaLW8vi5T1Jc4_dict-Release-822f15e9d72d2b8cb728.json",
+					"name" : "ld2WaLW8vi5T1Jc4_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "ol7S9KyQac6ha9jx_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-ol7S9KyQac6ha9jx_dict-Release-d11b36692262f2df2999.json",
+					"name" : "ol7S9KyQac6ha9jx_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "uYAjxVRIxvVorvFH_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-uYAjxVRIxvVorvFH_dict-Release-9bedd8c66a3af16abbee.json",
+					"name" : "uYAjxVRIxvVorvFH_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "veFgyRp2x3REe3GL_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-veFgyRp2x3REe3GL_dict-Release-e57c31b2224a2396f4ba.json",
+					"name" : "veFgyRp2x3REe3GL_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "wRwyqMWjICOR77MH_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-wRwyqMWjICOR77MH_dict-Release-3ccd5c814d00825628fd.json",
+					"name" : "wRwyqMWjICOR77MH_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "zUMRWAkSUhSOpeVz_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-zUMRWAkSUhSOpeVz_dict-Release-2dc21bc53a64886dfa42.json",
+					"name" : "zUMRWAkSUhSOpeVz_dict",
+					"projectIndex" : 1
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						4
+					],
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-f040eec181a89de70dbe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						4
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						19,
+						47,
+						48,
+						49
+					],
+					"build" : "_deps/juce-build",
+					"childIndexes" : 
+					[
+						2,
+						3
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.juce-build-Release-feb666f2552ae83a0756.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "build/_deps/juce-src",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						16,
+						17,
+						18,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41,
+						42,
+						43,
+						44,
+						45,
+						46,
+						51,
+						52,
+						54,
+						55,
+						56,
+						57,
+						58,
+						59
+					],
+					"build" : "_deps/juce-build/modules",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.juce-build.modules-Release-7f225451825e276bd5b4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "build/_deps/juce-src/modules"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						15,
+						33
+					],
+					"build" : "_deps/juce-build/extras/Build",
+					"childIndexes" : 
+					[
+						4
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.juce-build.extras.Build-Release-8def0d7f97e7fb585df1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "build/_deps/juce-src/extras/Build"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						50,
+						53
+					],
+					"build" : "_deps/juce-build/extras/Build/juceaide",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.juce-build.extras.Build.juceaide-Release-18c705668d59ce0084ac.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "build/_deps/juce-src/extras/Build/juceaide"
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						4
+					],
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "LiveCue",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						4
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41,
+						42,
+						43,
+						44,
+						45,
+						46,
+						47,
+						48,
+						49,
+						50,
+						51,
+						52,
+						53,
+						54,
+						55,
+						56,
+						57,
+						58,
+						59
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					"name" : "JUCE",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-Release-ccec9ad9af7214dae3c5.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ALL_BUILD::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-ALL_BUILD-Release-b7d12e9f0792e5b011c3.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "LiveCue::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LiveCue-Release-676b7d26157ef2f3b409.json",
+					"name" : "LiveCue",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "LiveCue_rc_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LiveCue_rc_lib-Release-a74ca13c575523242ce2.json",
+					"name" : "LiveCue_rc_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-Release-71df62d8ab4f2d142104.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 2,
+					"id" : "1DxLVfKU3TY6Muvy_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-1DxLVfKU3TY6Muvy_dict-MinSizeRel-8cf19a9412fd7ea62239.json",
+					"name" : "1DxLVfKU3TY6Muvy_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "2BwjC0FR1LO865xR_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-2BwjC0FR1LO865xR_dict-MinSizeRel-c2ce7e73d7e9bbfcf8ea.json",
+					"name" : "2BwjC0FR1LO865xR_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "8kRQLIgAri35UqdA_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-8kRQLIgAri35UqdA_dict-MinSizeRel-44c6b32a29510a460ef2.json",
+					"name" : "8kRQLIgAri35UqdA_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "G4wc7QRkErO4Hs2P_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-G4wc7QRkErO4Hs2P_dict-MinSizeRel-1f5f4670820312cc09c7.json",
+					"name" : "G4wc7QRkErO4Hs2P_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Git::Git::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Git__Git-MinSizeRel-b208927bcd7534eee8ed.json",
+					"name" : "Git::Git",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "HxnubXEtt1McWNO9_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-HxnubXEtt1McWNO9_dict-MinSizeRel-56d0fb998c73db10236a.json",
+					"name" : "HxnubXEtt1McWNO9_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "MpUbS6kSCZAy8VPu_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-MpUbS6kSCZAy8VPu_dict-MinSizeRel-62ca6f453a3a799cdaa4.json",
+					"name" : "MpUbS6kSCZAy8VPu_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "QZjr7SHOGJTxWS7H_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-QZjr7SHOGJTxWS7H_dict-MinSizeRel-9b24712d9e961cd1c7c5.json",
+					"name" : "QZjr7SHOGJTxWS7H_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "R4FLrHT6KBDSDdcl_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-R4FLrHT6KBDSDdcl_dict-MinSizeRel-72d54af2d011fd9d2ee2.json",
+					"name" : "R4FLrHT6KBDSDdcl_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "W5OHoIBzfNKPe0uy_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-W5OHoIBzfNKPe0uy_dict-MinSizeRel-612587a3ac3576bfdc1d.json",
+					"name" : "W5OHoIBzfNKPe0uy_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "ZK0ZpCbHYwAz0I62_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-ZK0ZpCbHYwAz0I62_dict-MinSizeRel-88d9e528b3a893af5641.json",
+					"name" : "ZK0ZpCbHYwAz0I62_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "bvoDgdTYMaPE4EpS_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-bvoDgdTYMaPE4EpS_dict-MinSizeRel-1a0e20cb3a841ce35c98.json",
+					"name" : "bvoDgdTYMaPE4EpS_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "cxorsoH7NOAIxlyM_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-cxorsoH7NOAIxlyM_dict-MinSizeRel-0705ec1edf52da467c50.json",
+					"name" : "cxorsoH7NOAIxlyM_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "e2cuQHDb6fIGuJCL_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-e2cuQHDb6fIGuJCL_dict-MinSizeRel-665ed7457e3b4e9570de.json",
+					"name" : "e2cuQHDb6fIGuJCL_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "fPeC1AjjNh3uOqYo_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-fPeC1AjjNh3uOqYo_dict-MinSizeRel-d6af49c3d63bbf9fe0b5.json",
+					"name" : "fPeC1AjjNh3uOqYo_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "j4R0QfSJKADjeP6I_dict::@b17b3e1e09fe040c08a3",
+					"jsonFile" : "target-j4R0QfSJKADjeP6I_dict-MinSizeRel-4bc7fba471fd2dacd771.json",
+					"name" : "j4R0QfSJKADjeP6I_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "jMMBcOfvrLRbU5cb_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-jMMBcOfvrLRbU5cb_dict-MinSizeRel-d8e2c223572c64f8f3e0.json",
+					"name" : "jMMBcOfvrLRbU5cb_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_analytics::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_analytics-MinSizeRel-a9faae11dfc49663fd40.json",
+					"name" : "juce_analytics",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_ara_headers::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_ara_headers-MinSizeRel-8cdb1cc9b3103c14c510.json",
+					"name" : "juce_ara_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "juce_atomic_wrapper::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-juce_atomic_wrapper-MinSizeRel-702c6e181f86163b0eec.json",
+					"name" : "juce_atomic_wrapper",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_basics::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_basics-MinSizeRel-a982abac0052ead50f88.json",
+					"name" : "juce_audio_basics",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_devices::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_devices-MinSizeRel-392bff2b8a3047c1ef6e.json",
+					"name" : "juce_audio_devices",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_formats::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_formats-MinSizeRel-34a18a57df8068d1c33f.json",
+					"name" : "juce_audio_formats",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client-MinSizeRel-4c99570fc84758c69cbc.json",
+					"name" : "juce_audio_plugin_client",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_AAX::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_AAX-MinSizeRel-be8a8ccf08e7789eeb10.json",
+					"name" : "juce_audio_plugin_client_AAX",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_LV2::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_LV2-MinSizeRel-43512345dd1399710305.json",
+					"name" : "juce_audio_plugin_client_LV2",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_Standalone::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_Standalone-MinSizeRel-b3862170bfb69467a108.json",
+					"name" : "juce_audio_plugin_client_Standalone",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_Unity::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_Unity-MinSizeRel-e1bda54ce78e1497ba30.json",
+					"name" : "juce_audio_plugin_client_Unity",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_VST::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_VST-MinSizeRel-7f80a7bdde4adea080ec.json",
+					"name" : "juce_audio_plugin_client_VST",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_VST3::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_VST3-MinSizeRel-b98dda8bfdbdb546aaa3.json",
+					"name" : "juce_audio_plugin_client_VST3",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_processors::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_processors-MinSizeRel-4a58f192634beddbbfc2.json",
+					"name" : "juce_audio_processors",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_utils::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_utils-MinSizeRel-66d47edd4142e9ab980d.json",
+					"name" : "juce_audio_utils",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_box2d::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_box2d-MinSizeRel-21457c796370ceb75ace.json",
+					"name" : "juce_box2d",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "juce_build_tools::@b17b3e1e09fe040c08a3",
+					"jsonFile" : "target-juce_build_tools-MinSizeRel-91dbf2c923868170b7da.json",
+					"name" : "juce_build_tools",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_core::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_core-MinSizeRel-95103f454f800ed56c72.json",
+					"name" : "juce_core",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_cryptography::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_cryptography-MinSizeRel-fb9e43f6fd632581a94b.json",
+					"name" : "juce_cryptography",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_data_structures::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_data_structures-MinSizeRel-951764367d09d66ad9d2.json",
+					"name" : "juce_data_structures",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_dsp::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_dsp-MinSizeRel-66b724e527b2fb099409.json",
+					"name" : "juce_dsp",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_events::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_events-MinSizeRel-e9f548eb7792983a54bc.json",
+					"name" : "juce_events",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_graphics::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_graphics-MinSizeRel-5cf190cf04a9f7544289.json",
+					"name" : "juce_graphics",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_gui_basics::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_gui_basics-MinSizeRel-626c047855bde5ffb610.json",
+					"name" : "juce_gui_basics",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_gui_extra::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_gui_extra-MinSizeRel-438ddf1bcafa0bff6886.json",
+					"name" : "juce_gui_extra",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_lilv_headers::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_lilv_headers-MinSizeRel-49ee7d793f9e1366d93d.json",
+					"name" : "juce_lilv_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_midi_ci::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_midi_ci-MinSizeRel-5bd2a79e15ad3eb4a51b.json",
+					"name" : "juce_midi_ci",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_opengl::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_opengl-MinSizeRel-0ac3ec0556748d94aa44.json",
+					"name" : "juce_opengl",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_osc::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_osc-MinSizeRel-83b8cd1a360aedfae051.json",
+					"name" : "juce_osc",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_product_unlocking::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_product_unlocking-MinSizeRel-2137a5b1a1716e9369ce.json",
+					"name" : "juce_product_unlocking",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "juce_recommended_config_flags::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-juce_recommended_config_flags-MinSizeRel-5ebbe66bbfb7d6377332.json",
+					"name" : "juce_recommended_config_flags",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "juce_recommended_lto_flags::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-juce_recommended_lto_flags-MinSizeRel-32af7feac999ef2bab13.json",
+					"name" : "juce_recommended_lto_flags",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "juce_recommended_warning_flags::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-juce_recommended_warning_flags-MinSizeRel-3126d67d612fa418fa9c.json",
+					"name" : "juce_recommended_warning_flags",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "juce_tools::juceaide::@39bbaba721cceed7ecae",
+					"jsonFile" : "target-juce_tools__juceaide-MinSizeRel-7aea5af13a1071ceb6f9.json",
+					"name" : "juce_tools::juceaide",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_video::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_video-MinSizeRel-86633a88d7f8086ef0da.json",
+					"name" : "juce_video",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_vst3_headers::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_vst3_headers-MinSizeRel-22bc66e2137572c87c2c.json",
+					"name" : "juce_vst3_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "juceaide::@39bbaba721cceed7ecae",
+					"jsonFile" : "target-juceaide-MinSizeRel-ddac9164fab79fbb08cb.json",
+					"name" : "juceaide",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "ld2WaLW8vi5T1Jc4_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-ld2WaLW8vi5T1Jc4_dict-MinSizeRel-822f15e9d72d2b8cb728.json",
+					"name" : "ld2WaLW8vi5T1Jc4_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "ol7S9KyQac6ha9jx_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-ol7S9KyQac6ha9jx_dict-MinSizeRel-d11b36692262f2df2999.json",
+					"name" : "ol7S9KyQac6ha9jx_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "uYAjxVRIxvVorvFH_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-uYAjxVRIxvVorvFH_dict-MinSizeRel-9bedd8c66a3af16abbee.json",
+					"name" : "uYAjxVRIxvVorvFH_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "veFgyRp2x3REe3GL_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-veFgyRp2x3REe3GL_dict-MinSizeRel-e57c31b2224a2396f4ba.json",
+					"name" : "veFgyRp2x3REe3GL_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "wRwyqMWjICOR77MH_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-wRwyqMWjICOR77MH_dict-MinSizeRel-3ccd5c814d00825628fd.json",
+					"name" : "wRwyqMWjICOR77MH_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "zUMRWAkSUhSOpeVz_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-zUMRWAkSUhSOpeVz_dict-MinSizeRel-2dc21bc53a64886dfa42.json",
+					"name" : "zUMRWAkSUhSOpeVz_dict",
+					"projectIndex" : 1
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						4
+					],
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-MinSizeRel-f040eec181a89de70dbe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						4
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						19,
+						47,
+						48,
+						49
+					],
+					"build" : "_deps/juce-build",
+					"childIndexes" : 
+					[
+						2,
+						3
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.juce-build-MinSizeRel-feb666f2552ae83a0756.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "build/_deps/juce-src",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						16,
+						17,
+						18,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41,
+						42,
+						43,
+						44,
+						45,
+						46,
+						51,
+						52,
+						54,
+						55,
+						56,
+						57,
+						58,
+						59
+					],
+					"build" : "_deps/juce-build/modules",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.juce-build.modules-MinSizeRel-7f225451825e276bd5b4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "build/_deps/juce-src/modules"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						15,
+						33
+					],
+					"build" : "_deps/juce-build/extras/Build",
+					"childIndexes" : 
+					[
+						4
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.juce-build.extras.Build-MinSizeRel-8def0d7f97e7fb585df1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "build/_deps/juce-src/extras/Build"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						50,
+						53
+					],
+					"build" : "_deps/juce-build/extras/Build/juceaide",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.juce-build.extras.Build.juceaide-MinSizeRel-18c705668d59ce0084ac.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "build/_deps/juce-src/extras/Build/juceaide"
+				}
+			],
+			"name" : "MinSizeRel",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						4
+					],
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "LiveCue",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						4
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41,
+						42,
+						43,
+						44,
+						45,
+						46,
+						47,
+						48,
+						49,
+						50,
+						51,
+						52,
+						53,
+						54,
+						55,
+						56,
+						57,
+						58,
+						59
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					"name" : "JUCE",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-MinSizeRel-ccec9ad9af7214dae3c5.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ALL_BUILD::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-ALL_BUILD-MinSizeRel-b7d12e9f0792e5b011c3.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "LiveCue::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LiveCue-MinSizeRel-d49bede4c5b4322cf5e8.json",
+					"name" : "LiveCue",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "LiveCue_rc_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LiveCue_rc_lib-MinSizeRel-bb62c7086a357308f4a1.json",
+					"name" : "LiveCue_rc_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-MinSizeRel-71df62d8ab4f2d142104.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 2,
+					"id" : "1DxLVfKU3TY6Muvy_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-1DxLVfKU3TY6Muvy_dict-RelWithDebInfo-8cf19a9412fd7ea62239.json",
+					"name" : "1DxLVfKU3TY6Muvy_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "2BwjC0FR1LO865xR_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-2BwjC0FR1LO865xR_dict-RelWithDebInfo-c2ce7e73d7e9bbfcf8ea.json",
+					"name" : "2BwjC0FR1LO865xR_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "8kRQLIgAri35UqdA_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-8kRQLIgAri35UqdA_dict-RelWithDebInfo-44c6b32a29510a460ef2.json",
+					"name" : "8kRQLIgAri35UqdA_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "G4wc7QRkErO4Hs2P_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-G4wc7QRkErO4Hs2P_dict-RelWithDebInfo-1f5f4670820312cc09c7.json",
+					"name" : "G4wc7QRkErO4Hs2P_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Git::Git::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Git__Git-RelWithDebInfo-b208927bcd7534eee8ed.json",
+					"name" : "Git::Git",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "HxnubXEtt1McWNO9_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-HxnubXEtt1McWNO9_dict-RelWithDebInfo-56d0fb998c73db10236a.json",
+					"name" : "HxnubXEtt1McWNO9_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "MpUbS6kSCZAy8VPu_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-MpUbS6kSCZAy8VPu_dict-RelWithDebInfo-62ca6f453a3a799cdaa4.json",
+					"name" : "MpUbS6kSCZAy8VPu_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "QZjr7SHOGJTxWS7H_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-QZjr7SHOGJTxWS7H_dict-RelWithDebInfo-9b24712d9e961cd1c7c5.json",
+					"name" : "QZjr7SHOGJTxWS7H_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "R4FLrHT6KBDSDdcl_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-R4FLrHT6KBDSDdcl_dict-RelWithDebInfo-72d54af2d011fd9d2ee2.json",
+					"name" : "R4FLrHT6KBDSDdcl_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "W5OHoIBzfNKPe0uy_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-W5OHoIBzfNKPe0uy_dict-RelWithDebInfo-612587a3ac3576bfdc1d.json",
+					"name" : "W5OHoIBzfNKPe0uy_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "ZK0ZpCbHYwAz0I62_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-ZK0ZpCbHYwAz0I62_dict-RelWithDebInfo-88d9e528b3a893af5641.json",
+					"name" : "ZK0ZpCbHYwAz0I62_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "bvoDgdTYMaPE4EpS_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-bvoDgdTYMaPE4EpS_dict-RelWithDebInfo-1a0e20cb3a841ce35c98.json",
+					"name" : "bvoDgdTYMaPE4EpS_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "cxorsoH7NOAIxlyM_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-cxorsoH7NOAIxlyM_dict-RelWithDebInfo-0705ec1edf52da467c50.json",
+					"name" : "cxorsoH7NOAIxlyM_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "e2cuQHDb6fIGuJCL_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-e2cuQHDb6fIGuJCL_dict-RelWithDebInfo-665ed7457e3b4e9570de.json",
+					"name" : "e2cuQHDb6fIGuJCL_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "fPeC1AjjNh3uOqYo_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-fPeC1AjjNh3uOqYo_dict-RelWithDebInfo-d6af49c3d63bbf9fe0b5.json",
+					"name" : "fPeC1AjjNh3uOqYo_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "j4R0QfSJKADjeP6I_dict::@b17b3e1e09fe040c08a3",
+					"jsonFile" : "target-j4R0QfSJKADjeP6I_dict-RelWithDebInfo-4bc7fba471fd2dacd771.json",
+					"name" : "j4R0QfSJKADjeP6I_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "jMMBcOfvrLRbU5cb_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-jMMBcOfvrLRbU5cb_dict-RelWithDebInfo-d8e2c223572c64f8f3e0.json",
+					"name" : "jMMBcOfvrLRbU5cb_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_analytics::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_analytics-RelWithDebInfo-a9faae11dfc49663fd40.json",
+					"name" : "juce_analytics",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_ara_headers::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_ara_headers-RelWithDebInfo-8cdb1cc9b3103c14c510.json",
+					"name" : "juce_ara_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "juce_atomic_wrapper::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-juce_atomic_wrapper-RelWithDebInfo-702c6e181f86163b0eec.json",
+					"name" : "juce_atomic_wrapper",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_basics::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_basics-RelWithDebInfo-a982abac0052ead50f88.json",
+					"name" : "juce_audio_basics",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_devices::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_devices-RelWithDebInfo-392bff2b8a3047c1ef6e.json",
+					"name" : "juce_audio_devices",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_formats::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_formats-RelWithDebInfo-34a18a57df8068d1c33f.json",
+					"name" : "juce_audio_formats",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client-RelWithDebInfo-4c99570fc84758c69cbc.json",
+					"name" : "juce_audio_plugin_client",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_AAX::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_AAX-RelWithDebInfo-be8a8ccf08e7789eeb10.json",
+					"name" : "juce_audio_plugin_client_AAX",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_LV2::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_LV2-RelWithDebInfo-43512345dd1399710305.json",
+					"name" : "juce_audio_plugin_client_LV2",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_Standalone::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_Standalone-RelWithDebInfo-b3862170bfb69467a108.json",
+					"name" : "juce_audio_plugin_client_Standalone",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_Unity::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_Unity-RelWithDebInfo-e1bda54ce78e1497ba30.json",
+					"name" : "juce_audio_plugin_client_Unity",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_VST::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_VST-RelWithDebInfo-7f80a7bdde4adea080ec.json",
+					"name" : "juce_audio_plugin_client_VST",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_plugin_client_VST3::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_plugin_client_VST3-RelWithDebInfo-b98dda8bfdbdb546aaa3.json",
+					"name" : "juce_audio_plugin_client_VST3",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_processors::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_processors-RelWithDebInfo-4a58f192634beddbbfc2.json",
+					"name" : "juce_audio_processors",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_audio_utils::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_audio_utils-RelWithDebInfo-66d47edd4142e9ab980d.json",
+					"name" : "juce_audio_utils",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_box2d::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_box2d-RelWithDebInfo-21457c796370ceb75ace.json",
+					"name" : "juce_box2d",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "juce_build_tools::@b17b3e1e09fe040c08a3",
+					"jsonFile" : "target-juce_build_tools-RelWithDebInfo-91dbf2c923868170b7da.json",
+					"name" : "juce_build_tools",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_core::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_core-RelWithDebInfo-95103f454f800ed56c72.json",
+					"name" : "juce_core",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_cryptography::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_cryptography-RelWithDebInfo-fb9e43f6fd632581a94b.json",
+					"name" : "juce_cryptography",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_data_structures::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_data_structures-RelWithDebInfo-951764367d09d66ad9d2.json",
+					"name" : "juce_data_structures",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_dsp::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_dsp-RelWithDebInfo-66b724e527b2fb099409.json",
+					"name" : "juce_dsp",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_events::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_events-RelWithDebInfo-e9f548eb7792983a54bc.json",
+					"name" : "juce_events",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_graphics::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_graphics-RelWithDebInfo-5cf190cf04a9f7544289.json",
+					"name" : "juce_graphics",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_gui_basics::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_gui_basics-RelWithDebInfo-626c047855bde5ffb610.json",
+					"name" : "juce_gui_basics",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_gui_extra::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_gui_extra-RelWithDebInfo-438ddf1bcafa0bff6886.json",
+					"name" : "juce_gui_extra",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_lilv_headers::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_lilv_headers-RelWithDebInfo-49ee7d793f9e1366d93d.json",
+					"name" : "juce_lilv_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_midi_ci::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_midi_ci-RelWithDebInfo-5bd2a79e15ad3eb4a51b.json",
+					"name" : "juce_midi_ci",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_opengl::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_opengl-RelWithDebInfo-0ac3ec0556748d94aa44.json",
+					"name" : "juce_opengl",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_osc::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_osc-RelWithDebInfo-83b8cd1a360aedfae051.json",
+					"name" : "juce_osc",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_product_unlocking::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_product_unlocking-RelWithDebInfo-2137a5b1a1716e9369ce.json",
+					"name" : "juce_product_unlocking",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "juce_recommended_config_flags::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-juce_recommended_config_flags-RelWithDebInfo-5ebbe66bbfb7d6377332.json",
+					"name" : "juce_recommended_config_flags",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "juce_recommended_lto_flags::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-juce_recommended_lto_flags-RelWithDebInfo-32af7feac999ef2bab13.json",
+					"name" : "juce_recommended_lto_flags",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "juce_recommended_warning_flags::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-juce_recommended_warning_flags-RelWithDebInfo-3126d67d612fa418fa9c.json",
+					"name" : "juce_recommended_warning_flags",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "juce_tools::juceaide::@39bbaba721cceed7ecae",
+					"jsonFile" : "target-juce_tools__juceaide-RelWithDebInfo-be34806f3ba2dc60b2f6.json",
+					"name" : "juce_tools::juceaide",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_video::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_video-RelWithDebInfo-86633a88d7f8086ef0da.json",
+					"name" : "juce_video",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "juce_vst3_headers::@d258f3a116863e478940",
+					"jsonFile" : "target-juce_vst3_headers-RelWithDebInfo-22bc66e2137572c87c2c.json",
+					"name" : "juce_vst3_headers",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "juceaide::@39bbaba721cceed7ecae",
+					"jsonFile" : "target-juceaide-RelWithDebInfo-ddac9164fab79fbb08cb.json",
+					"name" : "juceaide",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "ld2WaLW8vi5T1Jc4_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-ld2WaLW8vi5T1Jc4_dict-RelWithDebInfo-822f15e9d72d2b8cb728.json",
+					"name" : "ld2WaLW8vi5T1Jc4_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "ol7S9KyQac6ha9jx_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-ol7S9KyQac6ha9jx_dict-RelWithDebInfo-d11b36692262f2df2999.json",
+					"name" : "ol7S9KyQac6ha9jx_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "uYAjxVRIxvVorvFH_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-uYAjxVRIxvVorvFH_dict-RelWithDebInfo-9bedd8c66a3af16abbee.json",
+					"name" : "uYAjxVRIxvVorvFH_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "veFgyRp2x3REe3GL_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-veFgyRp2x3REe3GL_dict-RelWithDebInfo-e57c31b2224a2396f4ba.json",
+					"name" : "veFgyRp2x3REe3GL_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "wRwyqMWjICOR77MH_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-wRwyqMWjICOR77MH_dict-RelWithDebInfo-3ccd5c814d00825628fd.json",
+					"name" : "wRwyqMWjICOR77MH_dict",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "zUMRWAkSUhSOpeVz_dict::@d258f3a116863e478940",
+					"jsonFile" : "target-zUMRWAkSUhSOpeVz_dict-RelWithDebInfo-2dc21bc53a64886dfa42.json",
+					"name" : "zUMRWAkSUhSOpeVz_dict",
+					"projectIndex" : 1
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						4
+					],
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-RelWithDebInfo-f040eec181a89de70dbe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						4
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						19,
+						47,
+						48,
+						49
+					],
+					"build" : "_deps/juce-build",
+					"childIndexes" : 
+					[
+						2,
+						3
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.juce-build-RelWithDebInfo-feb666f2552ae83a0756.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "build/_deps/juce-src",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						16,
+						17,
+						18,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41,
+						42,
+						43,
+						44,
+						45,
+						46,
+						51,
+						52,
+						54,
+						55,
+						56,
+						57,
+						58,
+						59
+					],
+					"build" : "_deps/juce-build/modules",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.juce-build.modules-RelWithDebInfo-7f225451825e276bd5b4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "build/_deps/juce-src/modules"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						15,
+						33
+					],
+					"build" : "_deps/juce-build/extras/Build",
+					"childIndexes" : 
+					[
+						4
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.juce-build.extras.Build-RelWithDebInfo-8def0d7f97e7fb585df1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "build/_deps/juce-src/extras/Build"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						50,
+						53
+					],
+					"build" : "_deps/juce-build/extras/Build/juceaide",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.juce-build.extras.Build.juceaide-RelWithDebInfo-18c705668d59ce0084ac.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 1,
+					"source" : "build/_deps/juce-src/extras/Build/juceaide"
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						4
+					],
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "LiveCue",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						4
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41,
+						42,
+						43,
+						44,
+						45,
+						46,
+						47,
+						48,
+						49,
+						50,
+						51,
+						52,
+						53,
+						54,
+						55,
+						56,
+						57,
+						58,
+						59
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					"name" : "JUCE",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-RelWithDebInfo-ccec9ad9af7214dae3c5.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ALL_BUILD::@9a0e04308f0a6b7f32df",
+					"jsonFile" : "target-ALL_BUILD-RelWithDebInfo-b7d12e9f0792e5b011c3.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "LiveCue::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LiveCue-RelWithDebInfo-b2e9f31f6fd3b3e833c5.json",
+					"name" : "LiveCue",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "LiveCue_rc_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LiveCue_rc_lib-RelWithDebInfo-031dab800232b70e6fbb.json",
+					"name" : "LiveCue_rc_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-RelWithDebInfo-71df62d8ab4f2d142104.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Luna/Downloads/LV/LV/build",
+		"source" : "C:/Users/Luna/Downloads/LV/LV"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	}
+}
